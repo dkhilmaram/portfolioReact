@@ -1,0 +1,143 @@
+/* ------------------------------
+   Contact Page Styling - Dark Blue Theme
+------------------------------ */
+
+/* Card */
+.contact-card {
+  background-color: #1f2937; /* dark gray */
+  border-radius: 16px;
+  padding: 28px;
+  max-width: 650px;
+  margin: 32px auto;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  font-family: 'Poppins', sans-serif;
+  color: #e5e7eb; /* light text */
+  text-align: center;
+}
+
+/* Headings */
+.contact-card h2 {
+  background: linear-gradient(90deg, #3b82f6, #60a5fa); /* blue gradient */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+/* Form Labels */
+.contact-form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  margin-bottom: 4px;
+  text-align: left;
+  color: #e5e7eb;
+}
+
+/* Inputs */
+.contact-form input,
+.contact-form textarea {
+  margin-top: 6px;
+  padding: 12px 14px;
+  border: 2px solid #374151;
+  border-radius: 12px;
+  font-size: 1rem;
+  background-color: #374151;
+  color: #e5e7eb;
+  transition: all 0.3s;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #9ca3af;
+  font-style: italic;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-image-slice: 1;
+  border-width: 2px;
+  border-image-source: linear-gradient(90deg, #3b82f6, #60a5fa);
+  box-shadow: 0 0 8px rgba(59, 130, 246, 0.4);
+  background-color: #1f2937;
+}
+
+/* Button */
+.contact-form .btn {
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+  color: #ffffff;
+  padding: 14px 22px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1rem;
+  margin-top: 12px;
+  transition: all 0.25s;
+}
+
+.contact-form .btn:hover {
+  background: linear-gradient(90deg, #2563eb, #1e40af);
+  transform: scale(1.03);
+}
+
+/* Messages */
+.contact-card .success-msg {
+  color: #10b981; /* green */
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.contact-card .error-msg {
+  color: #ef4444; /* red */
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Social Links - ONLY ICONS, centered */
+.contact-card .social-links {
+  margin-top: 28px;
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.contact-card .social-links li a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: #374151; /* dark circle */
+  color: #60a5fa; /* blue icons */
+  font-size: 1.5rem;
+  transition: all 0.3s;
+}
+
+.contact-card .social-links li a:hover {
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+  color: #ffffff;
+  transform: scale(1.15);
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .contact-card {
+    padding: 20px;
+    margin: 16px;
+  }
+
+  .contact-form .btn {
+    width: 100%;
+  }
+
+  .contact-card .social-links {
+    flex-direction: row;
+    gap: 12px;
+  }
+}

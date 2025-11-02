@@ -1,0 +1,123 @@
+/* Dark Card */
+.login-card {
+  background-color: #1f2937; /* dark gray */
+  padding: 28px;
+  max-width: 480px;
+  margin: 32px auto;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  font-family: 'Poppins', sans-serif;
+  color: #e5e7eb; /* light text */
+  text-align: center;
+}
+
+/* Headings */
+.login-card h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Form */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: left;
+}
+
+.login-form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+}
+
+.login-form input {
+  margin-top: 6px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 2px solid #374151;
+  background-color: #374151;
+  color: #e5e7eb;
+  font-size: 1rem;
+  transition: all 0.3s;
+}
+
+.login-form input::placeholder {
+  color: #9ca3af;
+  font-style: italic;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-image-slice: 1;
+  border-width: 2px;
+  border-image-source: linear-gradient(90deg, #3b82f6, #60a5fa);
+  box-shadow: 0 0 8px rgba(59, 130, 246, 0.4);
+  background-color: #1f2937;
+}
+
+/* Button */
+.btn {
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+  color: #fff;
+  padding: 14px 22px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: all 0.25s;
+}
+
+.btn:hover {
+  background: linear-gradient(90deg, #2563eb, #1e40af);
+  transform: scale(1.03);
+}
+
+/* Error Message */
+.error-msg {
+  color: #ef4444;
+  font-weight: 600;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+/* Switch Login/Register */
+.switch-text {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.btn-switch {
+  background-color: #2563eb;
+  color: #fff;
+  padding: 6px 14px;
+  margin-left: 6px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  border: none;
+  transition: all 0.25s;
+}
+
+.btn-switch:hover {
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .login-card {
+    padding: 20px;
+    margin: 16px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}

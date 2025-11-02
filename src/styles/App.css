@@ -1,0 +1,294 @@
+/* ------------------------------
+   Reset & Global Styles
+------------------------------ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+body, .app-root {
+  min-height: 100vh;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ------------------------------
+   Light Theme
+------------------------------ */
+body.light, .app-root.light {
+  background-color: #f5f7fa;
+  color: #111827;
+}
+
+body.light .nav {
+  background-color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+body.light .card {
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+body.light .btn {
+  background-color: #2563eb;
+  color: #fff;
+}
+
+body.light .btn:hover {
+  background-color: #1e40af;
+}
+
+body.light .social-links li a {
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+body.light .social-links li a:hover {
+  background-color: #2563eb;
+  color: #fff;
+}
+
+body.light .footer {
+  background-color: #ffffff;
+  color: #111827;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* ------------------------------
+   Dark Theme
+------------------------------ */
+body.dark, .app-root.dark {
+  background-color: #111827;
+  color: #e5e7eb;
+}
+
+body.dark .nav {
+  background-color: #1f2937;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+}
+
+body.dark .card {
+  background-color: #1f2937;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+body.dark .btn {
+  background-color: #3b82f6;
+  color: #fff;
+}
+
+body.dark .btn:hover {
+  background-color: #2563eb;
+}
+
+body.dark .social-links li a {
+  background-color: #374151;
+  color: #e5e7eb;
+}
+
+body.dark .social-links li a:hover {
+  background-color: #2563eb;
+  color: #fff;
+}
+
+body.dark .footer {
+  background-color: #1f2937;
+  color: #e5e7eb;
+  border-top: 1px solid #374151;
+}
+
+/* ------------------------------
+   Navbar
+------------------------------ */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  transition: background-color 0.3s;
+}
+
+.nav .brand strong {
+  font-size: 1.5rem;
+  color: #3b82f6;
+}
+
+.nav .links a {
+  margin-left: 16px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.nav .links a:hover {
+  background-color: #2563eb;
+  color: #fff;
+}
+
+/* ------------------------------
+   Footer
+------------------------------ */
+.footer {
+  padding: 16px 32px;
+  text-align: center;
+  margin-top: 48px;
+  font-size: 0.875rem;
+}
+
+/* ------------------------------
+   Cards
+------------------------------ */
+.card {
+  padding: 24px;
+  margin: 24px auto;
+  border-radius: 12px;
+  max-width: 800px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ------------------------------
+   Buttons
+------------------------------ */
+.btn {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+  text-align: center;
+}
+
+/* ------------------------------
+   Forms
+------------------------------ */
+.contact-form label,
+.form-row label {
+  display: block;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.contact-form input,
+.contact-form textarea,
+.form-row input {
+  width: 100%;
+  padding: 8px 12px;
+  margin-top: 4px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  transition: 0.2s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.form-row input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59,130,246,0.2);
+}
+
+/* ------------------------------
+   Messages
+------------------------------ */
+.success-msg {
+  color: #16a34a;
+  margin-bottom: 12px;
+}
+
+.error-msg {
+  color: #dc2626;
+  margin-bottom: 12px;
+}
+
+/* ------------------------------
+   Social Links
+------------------------------ */
+.social-links {
+  margin-top: 16px;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+/* ------------------------------
+   Projects Grid
+------------------------------ */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.project-card ul {
+  margin-top: 8px;
+  padding-left: 20px;
+}
+
+/* ------------------------------
+   Home Section
+------------------------------ */
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.profile-image {
+  border-radius: 12px;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 2px solid #3b82f6;
+}
+
+/* ------------------------------
+   Responsive
+------------------------------ */
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav .links {
+    margin-top: 8px;
+  }
+
+  .card {
+    margin: 16px;
+    padding: 16px;
+  }
+
+  .profile-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .profile-image {
+    width: 120px;
+    height: 120px;
+  }
+}
